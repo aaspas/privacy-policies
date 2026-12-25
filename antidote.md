@@ -19,8 +19,6 @@ To deliver its core call-blocking and local call-management features, Antidote r
 
 * **Caller ID & Spam App Role (`CallScreeningService`):** Used exclusively on-device to screen incoming calls, block unknown numbers or user-defined number series, and apply your chosen call-handling preference (disconnecting silently in the background or allowing calls to ring).
 * **`READ_CONTACTS`:** Used solely on-device to check whether an incoming call is from a saved contact or an unknown number. Your contacts are never copied, stored externally, or uploaded anywhere.
-* **`READ_CALL_LOG`:** Used locally to identify and read recent blocked call entries so the app can manage and display relevant blocked-call information within the app according to your settings.
-* **`WRITE_CALL_LOG`:** Used strictly on-device when enabled by your settings to remove or hide blocked call entries from the phone’s default dialer call log. No other call records are modified or exported.
 * **`POST_NOTIFICATIONS`:** Used solely to display local notifications related to app activity, such as alerts about blocked calls or important service status updates.
 
 
